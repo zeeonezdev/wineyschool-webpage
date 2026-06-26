@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กฎกิจกรรม - WINEY SCHOOL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { bgDark: '#0e0e11', cardDark: '#161618', borderDark: '#262626' },
+                    fontFamily: { sans: ['Prompt', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0e0e11;
+            color: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 140px;
+        }
+
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+        
+    <nav class="border-b border-borderDark bg-bgDark/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="images/logo.png" alt="Winey School Logo" class="w-8 h-8 object-contain">
+                <span class="font-semibold text-base tracking-wide uppercase">WINEY SCHOOL</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center gap-6">
+                <div class="flex gap-5 text-sm font-light text-gray-400">
+                    <a href="index.html" class="hover:text-white transition">หน้าแรก</a>
+                    <a href="updates.html" class="hover:text-white transition">อัปเดต</a>
+                    <a href="server_rules.html" class="hover:text-white transition">กฎประเทศ</a>
+                    <a href="event_rule.html" class="hover:text-white transition text-white font-medium">กฎกิจกรรม</a>
+                    <a href="rules.html" class="hover:text-white transition">กฎระเบียบ & นโยบาย</a>
+                    <a href="staff.html" class="hover:text-white transition">บุคลากร</a>
+                </div>
+                <div class="h-4 w-px bg-borderDark"></div>
+                <a href="https://discord.gg/PwswGCaHSa" target="_blank" title="Join our Discord" class="text-gray-400 hover:text-[#5865F2] hover:scale-110 transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M13.545 2.907a13.227 13.227 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.19 12.19 0 0 0-3.658 0 8.258 8.258 0 0 0-.412-.833.051.051 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.041.041 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032c.001.014.01.028.021.037a13.276 13.276 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019c.308-.42.582-.863.818-1.329a.05.05 0 0 0-.01-.059.051.051 0 0 0-.018-.011 8.875 8.875 0 0 1-1.248-.595.05.05 0 0 1-.02-.066.051.051 0 0 1 .015-.019c.084-.063.168-.129.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.052.052 0 0 1 .053.007c.08.066.164.132.248.195a.051.051 0 0 1-.004.085 8.254 8.254 0 0 1-1.249.594.05.05 0 0 0-.03.03.052.052 0 0 0 .02.059c.236.466.51.91.819 1.329a.05.05 0 0 0 .056.019 13.235 13.235 0 0 0 4.001-2.02.049.049 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.034.034 0 0 0-.02-.019Zm-8.198 7.307c-.789 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612Zm5.316 0c-.788 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612Z"/>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="lg:hidden text-gray-400 hover:text-white focus:outline-none p-2 ml-auto">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#0e0e11] border-t border-borderDark w-full">
+            <div class="px-4 py-4 flex flex-col gap-1 text-sm font-light text-gray-400">
+                <a href="index.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">หน้าแรก</a>
+                <a href="updates.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">อัปเดต</a>
+                <a href="server_rules.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">กฎประเทศ</a>
+                <a href="event_rule.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition text-white font-medium bg-white/5">กฎกิจกรรม</a>
+                <a href="rules.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">กฎระเบียบ & นโยบาย</a>
+                <a href="staff.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">บุคลากร</a>
+                <div class="h-px w-full bg-borderDark my-2"></div>
+                <a href="https://discord.gg/PwswGCaHSa" target="_blank" class="block px-4 py-2 rounded-md text-[#5865F2] hover:bg-[#5865F2]/10 transition font-medium flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M13.545 2.907a13.227 13.227 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.19 12.19 0 0 0-3.658 0 8.258 8.258 0 0 0-.412-.833.051.051 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.041.041 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032c.001.014.01.028.021.037a13.276 13.276 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019c.308-.42.582-.863.818-1.329a.05.05 0 0 0-.01-.059.051.051 0 0 0-.018-.011 8.875 8.875 0 0 1-1.248-.595.05.05 0 0 1-.02-.066.051.051 0 0 1 .015-.019c.084-.063.168-.129.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.052.052 0 0 1 .053.007c.08.066.164.132.248.195a.051.051 0 0 1-.004.085 8.254 8.254 0 0 1-1.249.594.05.05 0 0 0-.03.03.052.052 0 0 0 .02.059c.236.466.51.91.819 1.329a.05.05 0 0 0 .056.019 13.235 13.235 0 0 0 4.001-2.02.049.049 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.034.034 0 0 0-.02-.019Zm-8.198 7.307c-.789 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612Zm5.316 0c-.788 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612Z"/>
+                    </svg>
+                    Join Discord
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    
+
+    <!-- In-page Navigation -->
+    <div class="border-b border-borderDark bg-cardDark sticky top-[73px] z-40">
+        <div
+            class="max-w-4xl mx-auto px-6 py-4 flex gap-6 overflow-x-auto whitespace-nowrap text-sm font-medium text-gray-400 no-scrollbar">
+            <a href="#airdrop" class="hover:text-yellow-500 transition">กิจกรรม AirDrop</a>
+            <a href="#capture" class="hover:text-yellow-500 transition">กิจกรรม ยึดจุด</a>
+            <a href="#wartime" class="hover:text-yellow-500 transition">กิจกรรม War Time</a>
+            <a href="#robbery" class="hover:text-yellow-500 transition">กิจกรรม งัดร้าน</a>
+            <a href="#flag" class="hover:text-yellow-500 transition">กิจกรรม ชิงธงหน้าโรงเรียน</a>
+            <a href="#bank" class="hover:text-yellow-500 transition">กิจกรรม ปล้นธนาคาร</a>
+        </div>
+    </div>
+
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-12 w-full">
+
+        <h1 class="text-3xl font-semibold mb-2">กฎกิจกรรม (Event Rules)</h1>
+        <p class="text-gray-400 mb-12">รายละเอียดและข้อบังคับสำหรับการเข้าร่วมกิจกรรมต่างๆ ภายในเซิร์ฟเวอร์</p>
+
+        <!-- AirDrop -->
+        <section id="airdrop" class="mb-20">
+            <h2 class="text-2xl font-medium text-gray-200 border-b border-borderDark pb-3 mb-6">🪂 กิจกรรม AirDrop</h2>
+            <div class="bg-cardDark border border-borderDark rounded-lg p-6 text-gray-300 font-light leading-relaxed">
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-200 font-medium">1. กฎเพิ่มเติม</p>
+                        <ul class="list-disc pl-5 mt-1 space-y-1 text-gray-400 text-sm">
+                            <li>กิจกรรม Airdrop เป็นกิจกรรม Toxic 100%</li>
+                            <li>ห้ามบูสต์ไมค์</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <p class="text-gray-200 font-medium">2. ผู้เล่นที่ต้องการจะเล่นกิจกรรมต้องใส่ช็อปเล่นกิจกรรมทุกกรณี</p>
+                    </div>
+
+                    <div>
+                        <p class="text-gray-200 font-medium">3. ห้ามตีก่อนเวลา เริ่มตีกันได้ทันทีหลังจากแอร์ดรอปเริ่ม</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+
+                    <div>
+                        <p class="text-gray-200 font-medium">4. กิจกรรม Airdrop ต้องตีจนกว่าจะเหลือแค่โรงเรียนตัวเองเท่านั้นที่เหลืออยู่ จึงจะสามารถเก็บแอร์ดรอปได้</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+
+                    <div>
+                        <p class="text-gray-200 font-medium">5. ห้ามพันธมิตรกับโรงเรียนอื่นในกิจกรรม</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากพันธมิตรจะโดนโทษตามกฎเซิฟเวอร์</span></p>
+                    </div>
+
+                    <div>
+                        <p class="text-gray-200 font-medium">6. ห้ามปล้น</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+
+                    <div>
+                        <p class="text-gray-200 font-medium">7. ห้ามใช้ Emote ในการเล่นกิจกรรม</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากใช้ Emote จะโดนโทษตามกฎเซิฟเวอร์</span></p>
+                    </div>
+
+                    <div>
+                        <p class="text-gray-200 font-medium">8. ห้ามปีนกล่องแอร์ดรอป</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+
+                    <div>
+                        <p class="text-gray-200 font-medium">9. ห้ามใช้ลำโพงในแอร์ดรอปทุกกรณี</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ยึดจุด -->
+        <section id="capture" class="mb-20">
+            <h2 class="text-2xl font-medium text-gray-200 border-b border-borderDark pb-3 mb-6">🚩 กิจกรรม ยึดจุด</h2>
+            <div class="bg-cardDark border border-borderDark rounded-lg p-6 text-gray-300 font-light leading-relaxed">
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-200 font-medium">1. ผู้เข้าร่วมกิจกรรมจำเป็นต้องสวมชุดช็อปตลอดเวลา</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากไม่สวมชุดช็อปจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">2. ไม่อนุญาตให้หาผลประโยชน์จากช่องโหว่หรือบั๊กของระบบกิจกรรม</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากพบว่าใช้บั๊กจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">3. ห้ามรวมหัวหรือทำพันธมิตรกับผู้เล่นจากสถาบันอื่น</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากทำพันธมิตรข้ามสถาบันจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">4. ไม่อนุญาตให้ทำการปล้นทรัพย์สินภายในพื้นที่กิจกรรม</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">5. หากพบผู้เล่นที่ไม่สวมชุดช็อปในบริเวณพื้นที่ยึดจุด สามารถเข้าโจมตีได้ทันทีในทุกกรณี</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">6. ห้ามเปิดใช้งานไอเทมลำโพงในระหว่างทำกิจกรรม</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">7. งดการใช้ท่าทาง (Emote) ทุกชนิดระหว่างเข้าร่วมกิจกรรม</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากฝ่าฝืนจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Time -->
+        <section id="wartime" class="mb-20">
+            <h2 class="text-2xl font-medium text-gray-200 border-b border-borderDark pb-3 mb-6">⚔️ กิจกรรม War Time</h2>
+            <div class="bg-cardDark border border-borderDark rounded-lg p-6 text-gray-300 font-light leading-relaxed">
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-200 font-medium">1. หากไม่ประสงค์จะเข้าร่วมกิจกรรมหรืออยู่ในพื้นที่ปะทะ กรุณาถอดชุดช็อปออก</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากใส่ชุดช็อปแล้วโดนโจมตี จะไม่มีการรับแจ้งความใดๆ</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">2. ผู้ที่ต้องการเข้าร่วมสงคราม (War Time) ต้องสวมชุดช็อปเท่านั้น</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากไม่สวมชุดช็อปจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">3. ห้ามอาศัยช่องโหว่หรือบั๊กของเกมเพื่อเอาเปรียบผู้เล่นอื่น</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากพบว่าใช้บั๊กจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">4. ไม่อนุญาตให้จับมือเป็นพันธมิตรกับโรงเรียนฝ่ายตรงข้าม</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากทำพันธมิตรข้ามสถาบันจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- งัดร้าน -->
+        <section id="robbery" class="mb-20">
+            <h2 class="text-2xl font-medium text-gray-200 border-b border-borderDark pb-3 mb-6">🏪 กิจกรรม งัดร้าน</h2>
+            <div class="bg-cardDark border border-borderDark rounded-lg p-6 text-gray-300 font-light leading-relaxed">
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-200 font-medium">1. ผู้เล่นทุกคนต้องแต่งกายด้วยชุดช็อปหากต้องการเข้าร่วมกิจกรรมนี้</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากไม่สวมชุดช็อปจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">2. ห้ามใช้บั๊กของเกมเพื่อช่วยในการงัดร้านโดยเด็ดขาด</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากพบว่าใช้บั๊กจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">3. ห้ามสร้างพันธมิตรข้ามสถาบันเพื่อร่วมกันงัดร้าน</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากทำพันธมิตรข้ามสถาบันจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">4. ห้ามเปิดใช้งานไอเทมลำโพงภายในบริเวณร้านค้า</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">5. ห้ามกดใช้ท่าทาง (Emote) ระหว่างการทำกิจกรรมนี้</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากฝ่าฝืนจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">6. ไม่อนุญาตให้ขึ้นไปยืนงัดตู้เซฟหรือระบบบนบริเวณเคาน์เตอร์</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">7. ห้ามนำตัวละครหรือยานพาหนะไปจอดขวางบริเวณทางเข้า-ออก</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">8. ห้ามทำการเบิกยานพาหนะทุกชนิดภายในพื้นที่ของร้านค้า</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ชิงธงหน้าโรงเรียน -->
+        <section id="flag" class="mb-20">
+            <h2 class="text-2xl font-medium text-gray-200 border-b border-borderDark pb-3 mb-6">🎌 กิจกรรม ชิงธงหน้าโรงเรียน</h2>
+            <div class="bg-cardDark border border-borderDark rounded-lg p-6 text-gray-300 font-light leading-relaxed">
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-200 font-medium">1. จำเป็นต้องสวมชุดช็อปหากต้องการเข้าร่วมการชิงธง</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากไม่สวมชุดช็อปจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">2. ห้ามใช้บั๊กหรือหาช่องโหว่ของระบบเพื่อเอาเปรียบ</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากพบว่าใช้บั๊กจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">3. ห้ามทำพันธมิตรกับต่างโรงเรียนเพื่อปกป้องหรือชิงธงร่วมกัน</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากทำพันธมิตรข้ามสถาบันจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">4. ไม่อนุญาตให้ใช้ท่าทาง (Emote) ในพื้นที่ชิงธง</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากฝ่าฝืนจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ปล้นธนาคาร -->
+        <section id="bank" class="mb-20">
+            <h2 class="text-2xl font-medium text-gray-200 border-b border-borderDark pb-3 mb-6">💰 กิจกรรม ปล้นธนาคาร</h2>
+            <div class="bg-cardDark border border-borderDark rounded-lg p-6 text-gray-300 font-light leading-relaxed">
+                <div class="space-y-4">
+                    <div>
+                        <p class="text-gray-200 font-medium">1. ผู้เข้าร่วมการปล้นธนาคารจะต้องสวมชุดช็อปเสมอ</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากไม่สวมชุดช็อปจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">2. ห้ามฉวยโอกาสใช้บั๊กของระบบธนาคารเพื่อผลประโยชน์</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากพบว่าใช้บั๊กจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">3. ห้ามจับมือเป็นพันธมิตรกับโรงเรียนอื่นในการเข้าปล้น</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากทำพันธมิตรข้ามสถาบันจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">4. ไม่อนุญาตให้ใช้ท่าทาง (Emote) ใดๆ ขณะปล้นธนาคาร</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">หากฝ่าฝืนจะโดนโทษตามกฎเซิร์ฟเวอร์</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gray-200 font-medium">5. ไม่อนุญาตให้ปีนหรือขึ้นไปยืนงัดระบบบนกำแพง</p>
+                        <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">บำเพ็ญประโยชน์ ขั้นต่ำ 500 ไม้ / ใบเหลือง🟨</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-borderDark py-6 text-center text-xs text-gray-500 mt-auto font-light">
+        <p>© 2026 ZEEONEZ. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กฎประเทศ - WINEY SCHOOL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { bgDark: '#0e0e11', cardDark: '#161618', borderDark: '#262626' },
+                    fontFamily: { sans: ['Prompt', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0e0e11;
+            color: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+        
+    <nav class="border-b border-borderDark bg-bgDark/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="images/logo.png" alt="Winey School Logo" class="w-8 h-8 object-contain">
+                <span class="font-semibold text-base tracking-wide uppercase">WINEY SCHOOL</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center gap-6">
+                <div class="flex gap-5 text-sm font-light text-gray-400">
+                    <a href="index.html" class="hover:text-white transition">หน้าแรก</a>
+                    <a href="updates.html" class="hover:text-white transition">อัปเดต</a>
+                    <a href="server_rules.html" class="hover:text-white transition text-white font-medium">กฎประเทศ</a>
+                    <a href="event_rule.html" class="hover:text-white transition">กฎกิจกรรม</a>
+                    <a href="rules.html" class="hover:text-white transition">กฎระเบียบ & นโยบาย</a>
+                    <a href="staff.html" class="hover:text-white transition">บุคลากร</a>
+                </div>
+                <div class="h-4 w-px bg-borderDark"></div>
+                <a href="https://discord.gg/PwswGCaHSa" target="_blank" title="Join our Discord" class="text-gray-400 hover:text-[#5865F2] hover:scale-110 transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M13.545 2.907a13.227 13.227 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.19 12.19 0 0 0-3.658 0 8.258 8.258 0 0 0-.412-.833.051.051 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.041.041 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032c.001.014.01.028.021.037a13.276 13.276 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019c.308-.42.582-.863.818-1.329a.05.05 0 0 0-.01-.059.051.051 0 0 0-.018-.011 8.875 8.875 0 0 1-1.248-.595.05.05 0 0 1-.02-.066.051.051 0 0 1 .015-.019c.084-.063.168-.129.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.052.052 0 0 1 .053.007c.08.066.164.132.248.195a.051.051 0 0 1-.004.085 8.254 8.254 0 0 1-1.249.594.05.05 0 0 0-.03.03.052.052 0 0 0 .02.059c.236.466.51.91.819 1.329a.05.05 0 0 0 .056.019 13.235 13.235 0 0 0 4.001-2.02.049.049 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.034.034 0 0 0-.02-.019Zm-8.198 7.307c-.789 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612Zm5.316 0c-.788 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612Z"/>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="lg:hidden text-gray-400 hover:text-white focus:outline-none p-2 ml-auto">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#0e0e11] border-t border-borderDark w-full">
+            <div class="px-4 py-4 flex flex-col gap-1 text-sm font-light text-gray-400">
+                <a href="index.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">หน้าแรก</a>
+                <a href="updates.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">อัปเดต</a>
+                <a href="server_rules.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition text-white font-medium bg-white/5">กฎประเทศ</a>
+                <a href="event_rule.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">กฎกิจกรรม</a>
+                <a href="rules.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">กฎระเบียบ & นโยบาย</a>
+                <a href="staff.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">บุคลากร</a>
+                <div class="h-px w-full bg-borderDark my-2"></div>
+                <a href="https://discord.gg/PwswGCaHSa" target="_blank" class="block px-4 py-2 rounded-md text-[#5865F2] hover:bg-[#5865F2]/10 transition font-medium flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M13.545 2.907a13.227 13.227 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.19 12.19 0 0 0-3.658 0 8.258 8.258 0 0 0-.412-.833.051.051 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.041.041 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032c.001.014.01.028.021.037a13.276 13.276 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019c.308-.42.582-.863.818-1.329a.05.05 0 0 0-.01-.059.051.051 0 0 0-.018-.011 8.875 8.875 0 0 1-1.248-.595.05.05 0 0 1-.02-.066.051.051 0 0 1 .015-.019c.084-.063.168-.129.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.052.052 0 0 1 .053.007c.08.066.164.132.248.195a.051.051 0 0 1-.004.085 8.254 8.254 0 0 1-1.249.594.05.05 0 0 0-.03.03.052.052 0 0 0 .02.059c.236.466.51.91.819 1.329a.05.05 0 0 0 .056.019 13.235 13.235 0 0 0 4.001-2.02.049.049 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.034.034 0 0 0-.02-.019Zm-8.198 7.307c-.789 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612Zm5.316 0c-.788 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612Z"/>
+                    </svg>
+                    Join Discord
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    
+
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-12 w-full">
+
+        <h1 class="text-3xl font-semibold mb-2">กฎประเทศ (Server Rules)</h1>
+        <p class="text-gray-400 mb-8">สัญลักษณ์บทลงโทษ : 🧹 = บำเพ็ญประโยชน์ (เก็บขยะ) | 🟨 = เตือน | 🟥 = แบน</p>
+
+        <div class="space-y-6">
+            <div class="mb-4">
+                <p class="text-gray-200">1. ห้ามพูดคุยหรือเอ่ยถึงเรื่องราวนอกเกม (OOC / Out of Character)
+                    ขณะทำการโรลเพลย์</p>
+                <p class="text-gray-400 font-light italic">Do not discuss or mention out-of-character (OOC) topics while
+                    roleplaying.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">2. ห้ามทวีตข้อความสแปม (ฟลัด), Toxic, ทวีตเรื่องนอกเกม
+                    หรือสวมรอยใช้เบอร์โทรศัพท์ผู้อื่นเพื่อผลประโยชน์</p>
+                <p class="text-gray-400 font-light italic">Do not spam tweets, be toxic, tweet about out-of-game topics,
+                    or impersonate others using their phone numbers.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50 / 🟨 /
+                        🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">3. ห้ามมีพฤติกรรมเจตนาก่อกวนหรือสร้างความเดือดร้อนรำคาญให้ผู้เล่นอื่น
+                    (แอดมินพิจารณาแบนได้ทันที)</p>
+                <p class="text-gray-400 font-light italic">Do not intentionally harass or cause a nuisance to other
+                    players.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">4. ไม่อนุญาตให้ใช้ชื่อหรือชุดตัวละครแบบล่องหน (ยกเว้นทีมงานและแอดมิน)</p>
+                <p class="text-gray-400 font-light italic">Invisible names or outfits are not allowed (except for
+                    staff).</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">5. แบนถาวรสำหรับการใช้โปรแกรมช่วยเล่น สคริปต์โกง หรือมอดเอาเปรียบทุกประเภท</p>
+                <p class="text-gray-400 font-light italic">Permanent ban for using any cheats, scripts, or mods to gain
+                    an unfair advantage.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">6. ห้ามตั้งรูปโปรไฟล์ในเชิงลามกอนาจาร หรือแอบอ้างนำรูปภาพของผู้อื่นมาใช้</p>
+                <p class="text-gray-400 font-light italic">Do not use pornographic profile pictures or impersonate
+                    others by using their photos.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">7. ห้ามใช้งานหลายไอดี (Multi-account) เพื่อการปั๊มของ หรือใช้เพื่อหลบหนีบทลงโทษ
+                </p>
+                <p class="text-gray-400 font-light italic">Do not use multiple accounts to farm items or evade
+                    punishments.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">8. ห้ามดิสเครดิต โจมตี แขวะเซิร์ฟเวอร์
+                    หรือนำเรื่องเก่าที่จบไปแล้วมาจุดประเด็นใหม่</p>
+                <p class="text-gray-400 font-light italic">Do not discredit the server or bring up old resolved drama.
+                </p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">9. ห้ามสวมรอยหรือแอบอ้างตนเองว่าเป็นแอดมินหรือทีมงานของเซิร์ฟเวอร์</p>
+                <p class="text-gray-400 font-light italic">Do not impersonate or falsely claim to be an admin or server
+                    staff.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">10. ห้ามฉ้อโกงหรือบิดพลิ้วไอเทม/ทรัพย์สินภายในเกมทุกกรณี</p>
+                <p class="text-gray-400 font-light italic">Scamming or cheating others out of in-game items is strictly
+                    prohibited.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">11. ห้ามใช้ Emote ที่ส่งผลต่อบั๊กแอนิเมชัน (อีโม 2) ยกเว้นการใช้รำต่อเนื่อง</p>
+                <p class="text-gray-400 font-light italic">Do not use emotes that cause animation glitches, except for
+                    continuous combat movements.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">12. ห้ามใช้ถ้อยคำหยาบคายหรือไม่สุภาพใน Discord ถือเป็นการไม่ให้เกียรติสถานที่
+                </p>
+                <p class="text-gray-400 font-light italic">Do not use vulgar or disrespectful language in the Discord
+                    server.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟨 / 🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">13. ห้าม Disconnect หนีการปล้น การปะทะ หรือหลบหนีทุกกรณี (Combat Logging)</p>
+                <p class="text-gray-400 font-light italic">Do not disconnect to escape a robbery or combat under any
+                    circumstances.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">14. ห้ามใช้ช่องโหว่ (บั๊ก) ของระบบเพื่อแสวงหาผลประโยชน์ให้ตนเอง</p>
+                <p class="text-gray-400 font-light italic">Do not exploit system vulnerabilities (bugs) for personal
+                    gain.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟨 / 🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">15. ไม่อนุญาตให้พูดถึง/โปรโมทเซิร์ฟเวอร์อื่น หรือโฆษณาร้านขายโปรแกรมโกง</p>
+                <p class="text-gray-400 font-light italic">Do not mention or promote other servers or cheat software
+                    shops.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟨 / 🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">16. ห้ามปลุกปั่น ยุยง หรือใช้ถ้อยคำที่สร้างความแตกแยกภายในเซิร์ฟเวอร์</p>
+                <p class="text-gray-400 font-light italic">Do not incite or use language that causes division within the
+                    server.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 150 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">17. ห้ามToxic รุนแรง เช่น เหยียดเชื้อชาติ เพศ (LGBTQ+) ศาสนา รูปร่างหน้าตา
+                    หรือบุพการี</p>
+                <p class="text-gray-400 font-light italic">Strictly no severe toxicity such as racism, homophobia,
+                    religious insults, or body shaming.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 350 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">18. ห้ามล่วงละเมิดทางเพศ (Sexual Harassment) ทั้งทางคำพูด การกระทำ อีโมต ทวีต
+                </p>
+                <p class="text-gray-400 font-light italic">Sexual harassment (verbal, physical, emotes, or tweets) is
+                    strictly prohibited.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 500 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">19. ห้ามปีนบันไดเพื่อชุบชีวิตผู้เล่น (หากเผลอปีนต้องลงมาทันที)</p>
+                <p class="text-gray-400 font-light italic">Do not climb ladders to revive players.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 100 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">20. ห้ามข่มขู่ผู้เล่นอื่นว่าจะไปแจ้งความให้โดนแบนหรือบำเพ็ญ</p>
+                <p class="text-gray-400 font-light italic">Do not threaten other players with bans or punishments.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">21. ห้ามทำร้ายร่างกายผู้เล่นอื่น (ต่อย ตี แทง) แบบมั่วซั่วไม่มีสาเหตุ (RDM)</p>
+                <p class="text-gray-400 font-light italic">Do not randomly attack other players without a valid roleplay
+                    reason (RDM).</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 75</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">22. ห้ามบูสต์ไมค์ ดัดเสียงจนแสบหู หรือเปิด Soundpad ก่อกวนผู้อื่น</p>
+                <p class="text-gray-400 font-light italic">Do not boost your microphone, use ear-piercing voice
+                    changers, or spam soundpads.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 200 + ปิดไมค์ 24
+                        ชม. / 🟨</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">23. ห้ามเข้าพื้นที่งานดำ หากไม่ได้ใส่ชุดช็อป (ผู้ที่สวมช็อปสามารถตีได้ทันที)
+                </p>
+                <p class="text-gray-400 font-light italic">Do not enter illegal job areas without wearing a shop outfit.
+                </p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">24. ห้ามทำพันธมิตรหรือรวมหัวกับผู้เล่นต่างโรงเรียน</p>
+                <p class="text-gray-400 font-light italic">Do not form alliances with players from different schools.
+                </p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">25. ห้ามขับรถบั้ม/ชนแบบจงใจก่อกวน ห้ามขับเข้าวงไฟต์ บีบแตรสร้างความรำคาญ</p>
+                <p class="text-gray-400 font-light italic">Do not intentionally ram vehicles, drive into active fight
+                    zones, or spam horns.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 100</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">26. ไม่อนุญาตให้ตัวละครผู้หญิงสวมใส่รองเท้าส้นสูงในการเล่นเด็ดขาด</p>
+                <p class="text-gray-400 font-light italic">Female characters are not allowed to wear high heels during
+                    gameplay.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">27. ผู้เล่นต้องแต่งตัวและเปลี่ยนแฟชั่นก่อนเข้าเล่น ห้ามใช้ชุดตัวละครเริ่มต้น
+                </p>
+                <p class="text-gray-400 font-light italic">Players must dress up before playing. Do not use the default
+                    starter character model.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50
+                        (ตักเตือน)</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">28. ห้ามตั้งชื่อตัวละครที่สื่อถึงคำหยาบ สองแง่สองง่าม หรือใช้ชื่อแอดมิน</p>
+                <p class="text-gray-400 font-light italic">Do not use character names that are vulgar, suggestive, or
+                    impersonate admins.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 150 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">29. ห้ามกด SHIFT + E เพื่อทำบั๊กลุกขึ้นจากการโดนยิงล้มหรือติดแอนิเมชัน</p>
+                <p class="text-gray-400 font-light italic">Do not press SHIFT + E to glitch and get back up from being
+                    knocked down.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 75</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">30. ผู้ที่ไม่ใส่ชุดช็อป ห้ามทำการชุบชีวิตผู้เล่นที่ใส่ชุดช็อป</p>
+                <p class="text-gray-400 font-light italic">Players not wearing a shop outfit cannot revive players who
+                    are.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">31. ผู้เล่นที่อยู่ในสถานะตัวใส (เพิ่งเกิด) ห้ามพูดบัฟหรืออุ้มศพโดยเด็ดขาด</p>
+                <p class="text-gray-400 font-light italic">Players in the ghost state (just spawned) must not trash-talk
+                    or carry bodies.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 100</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">32. ห้ามผู้เล่นต่างสถานะชุด (คนใส่ช็อป กับ คนไม่ใส่ช็อป) พูดบัฟใส่กัน</p>
+                <p class="text-gray-400 font-light italic">Players in different outfit states must not trash-talk each
+                    other.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 100</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">33. ห้ามสวมหรือถอดชุดช็อปต่อหน้าคู่กรณี</p>
+                <p class="text-gray-400 font-light italic">Do not put on or take off a shop outfit in front of an
+                    opponent.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">34. ห้ามหนีลงน้ำขณะอยู่ในวงไฟต์ หากเผลอตกลงไปต้องรีบขึ้นฝั่งทันที</p>
+                <p class="text-gray-400 font-light italic">Do not jump into the water to escape a fight.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">35. ห้ามก่อกวนหรือสร้างความปั่นป่วนภายในโรงเรียนเดียวกัน</p>
+                <p class="text-gray-400 font-light italic">Do not cause trouble or incite chaos within your own school.
+                </p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 100 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">36. ห้ามจงใจกลั่นแกล้งโดยการอุ้มศพผู้เล่นอื่นไปทิ้ง</p>
+                <p class="text-gray-400 font-light italic">Do not intentionally grief others by carrying and dumping
+                    their bodies.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 75</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">37. ห้ามเปิดไมค์อัตโนมัติเพื่อด่าทอ (Toxic) ในสถานะตอนตาย</p>
+                <p class="text-gray-400 font-light italic">Do not use auto-mic to be toxic or trash-talk while you are
+                    dead.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50 + ปิดไมค์ 24
+                        ชม.</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">38. ห้ามใช้ Emote ป่วนในขณะที่มีกิจกรรมส่วนรวมภายในเซิร์ฟเวอร์</p>
+                <p class="text-gray-400 font-light italic">Do not use emotes to disrupt server-wide events.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">39. กิจกรรมเซิร์ฟเวอร์สงวนสิทธิ์ให้เฉพาะผู้เล่นที่สวมชุดช็อปเท่านั้น</p>
+                <p class="text-gray-400 font-light italic">Server events are exclusively for players wearing shop
+                    outfits.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">40. ห้ามนำเรื่องในเกมไปทักด่าทอนอกเกม</p>
+                <p class="text-gray-400 font-light italic">Do not take in-game conflicts out-of-game to harass others.
+                </p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 100 / 🟨 /
+                        🟥</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">41. ห้ามชักชวน ยุยง หรือชี้นำให้ผู้เล่นอื่นทำผิดกฎเซิร์ฟเวอร์</p>
+                <p class="text-gray-400 font-light italic">Do not encourage or guide other players to break server
+                    rules.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 100 / 🟨</span>
+                </p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">42. ห้ามใช้มอเตอร์ไซค์สร้างดาเมจในการต่อสู้ เช่น ถีบรถ ปืนตบ</p>
+                <p class="text-gray-400 font-light italic">Do not use motorcycles to deal damage in combat, such as
+                    kicking from bikes.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 75</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">43. ตัวละครผู้ชายไซส์อ้วน ห้ามสวมชุดช็อปเกราะทุกกรณี</p>
+                <p class="text-gray-400 font-light italic">Overweight male characters are not allowed to wear armored
+                    shop outfits.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">44. ไม่อนุญาตให้เบิกยานพาหนะภายในบริเวณโรงเรียน</p>
+                <p class="text-gray-400 font-light italic">Vehicle retrieval is not allowed inside the school premises.
+                </p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 500</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">45. ห้ามใช้งานไอเทมลำโพงขณะกำลังปะทะ (เล่นไฟต์) ทุกกรณี</p>
+                <p class="text-gray-400 font-light italic">Do not use the boombox item during combat under any
+                    circumstances.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 100</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">46. ผู้เล่นที่กำลังรับโทษบำเพ็ญประโยชน์ ห้ามบัฟหรือทำร้ายผู้อื่นโดยเด็ดขาด</p>
+                <p class="text-gray-400 font-light italic">Players serving community service must not trash-talk or
+                    attack others.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">47. ห้ามใช้บั๊กของเกมในการชุบชีวิต เช่น ชุบทะลุกำแพง</p>
+                <p class="text-gray-400 font-light italic">Do not use game bugs to revive others, such as reviving
+                    through walls.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+
+        </div>
+
+        <div class="mt-12 pt-8 border-t border-borderDark space-y-6">
+            <h2 class="text-xl font-medium text-gray-200">ข้อควรรู้เพิ่มเติม (Additional Rules)</h2>
+            <div class="mb-4">
+                <p class="text-gray-200">- หากกดทำหนังสือโดยไม่ใส่ชุดช็อป ผู้เล่นอื่นมีสิทธิ์โจมตีได้ทุกกรณี</p>
+                <p class="text-gray-400 font-light italic">If a player interacts with books without wearing a shop
+                    outfit, they can be attacked by anyone.</p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">- หากแจ้งแบนผู้เล่นอื่นด้วยเจตนาแอบแฝงแล้วมีคลิปยืนยันโต้แย้ง ผู้แจ้งจะโดนโทษ
+                    *2</p>
+                <p class="text-gray-400 font-light italic">Malicious false reports with counter-evidence will result in
+                    a double penalty for the reporter.</p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">- กฎการสวมชุดช็อปต่อหน้า (Shop Outfit Rules):</p>
+                <p class="text-gray-400 font-light italic">1. พื้นที่ไฟต์ทั่วไป ต้องเว้นระยะอย่างน้อย 100 เมตร
+                    และรออนิเมชันสวมชุดเสร็จ (ประมาณ 3 วิ) โทษ: บำเพ็ญ 300<br>2. การบุกโรงเรียนอื่น
+                    ต้องสวมชุดช็อปให้เรียบร้อยตั้งแต่หน้าประตูก่อนเข้า โทษ: บำเพ็ญ 300<br>3. ฝ่ายตั้งรับในโรงเรียนตัวเอง
+                    สามารถสวมชุดได้ทุกจุด แต่ต้องรออนิเมชันเสร็จก่อนวิ่งเข้าไฟต์ โทษ: บำเพ็ญ 300</p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">- อนุญาตให้ Toxic ได้ 100% รวมถึงบัฟหรือเปิดไมค์อัตโนมัติได้ตอนตาย</p>
+                <p class="text-gray-400 font-light italic">100% Toxicity is allowed, including auto-mic and
+                    trash-talking while dead.</p>
+            </div>
+        </div>
+
+        <div class="mt-12 pt-8 border-t border-borderDark space-y-6">
+            <h2 class="text-xl font-medium text-gray-200">กฎผู้เล่นต่างประเทศ (International Players Rules)</h2>
+            <div class="mb-4">
+                <p class="text-gray-200">- หาก Ping สูงกว่า 350 ให้งดเข้าร่วมวงไฟต์ทันที</p>
+                <p class="text-gray-400 font-light italic">If Ping is higher than 350, do not engage in fights.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 50</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">- ห้ามผู้เล่นปกติไปบัฟหรือด่าผู้เล่นที่สวมปลอกแขนต่างชาติเกี่ยวกับเรื่อง Ping
+                    หรืออินเทอร์เน็ต</p>
+                <p class="text-gray-400 font-light italic">Do not insult international players about their Ping or
+                    internet connection.</p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🧹 200</span></p>
+            </div>
+            <div class="mb-4">
+                <p class="text-gray-200">- ห้ามด่าทอหรือแซะประเทศที่ผู้เล่นอาศัยอยู่โดยเด็ดขาด</p>
+                <p class="text-gray-400 font-light italic">Do not insult or mock the country of residence of any player.
+                </p>
+                <p class="text-gray-500 text-sm mt-1">บทลงโทษ (Penalty): <span class="text-gray-300">🟨</span></p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="border-t border-borderDark py-6 text-center text-xs text-gray-500 mt-auto font-light">
+        <p>© 2026 ZEEONEZ. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
