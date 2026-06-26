@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กฎระเบียบและนโยบาย - WINEY SCHOOL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { bgDark: '#0e0e11', cardDark: '#161618', borderDark: '#262626' },
+                    fontFamily: { sans: ['Prompt', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0e0e11;
+            color: #ffffff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+            
+    <nav class="border-b border-borderDark bg-bgDark/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="images/logo.png" alt="Winey School Logo" class="w-8 h-8 object-contain">
+                <span class="font-semibold text-base tracking-wide uppercase">WINEY SCHOOL</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center gap-6">
+                <div class="flex gap-5 text-sm font-light text-gray-400">
+                    <a href="index.html" class="hover:text-white transition">หน้าแรก</a>
+                    <a href="updates.html" class="hover:text-white transition">อัปเดต</a>
+                    <a href="server_rules.html" class="hover:text-white transition">กฎประเทศ</a>
+                    <a href="event_rule.html" class="hover:text-white transition">กฎกิจกรรม</a>
+                    <a href="rules.html" class="hover:text-white transition text-white font-medium">กฎระเบียบ & นโยบาย</a>
+                    <a href="staff.html" class="hover:text-white transition">บุคลากร</a>
+                </div>
+                <div class="h-4 w-px bg-borderDark"></div>
+                <a href="https://discord.gg/PwswGCaHSa" target="_blank" title="Join our Discord" class="text-gray-400 hover:text-[#5865F2] hover:scale-110 transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M13.545 2.907a13.227 13.227 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.19 12.19 0 0 0-3.658 0 8.258 8.258 0 0 0-.412-.833.051.051 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.041.041 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032c.001.014.01.028.021.037a13.276 13.276 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019c.308-.42.582-.863.818-1.329a.05.05 0 0 0-.01-.059.051.051 0 0 0-.018-.011 8.875 8.875 0 0 1-1.248-.595.05.05 0 0 1-.02-.066.051.051 0 0 1 .015-.019c.084-.063.168-.129.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.052.052 0 0 1 .053.007c.08.066.164.132.248.195a.051.051 0 0 1-.004.085 8.254 8.254 0 0 1-1.249.594.05.05 0 0 0-.03.03.052.052 0 0 0 .02.059c.236.466.51.91.819 1.329a.05.05 0 0 0 .056.019 13.235 13.235 0 0 0 4.001-2.02.049.049 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.034.034 0 0 0-.02-.019Zm-8.198 7.307c-.789 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612Zm5.316 0c-.788 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612Z"/>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="lg:hidden text-gray-400 hover:text-white focus:outline-none p-2 ml-auto">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#0e0e11] border-t border-borderDark w-full">
+            <div class="px-4 py-4 flex flex-col gap-1 text-sm font-light text-gray-400">
+                <a href="index.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">หน้าแรก</a>
+                <a href="updates.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">อัปเดต</a>
+                <a href="server_rules.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">กฎประเทศ</a>
+                <a href="event_rule.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">กฎกิจกรรม</a>
+                <a href="rules.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition text-white font-medium bg-white/5">กฎระเบียบ & นโยบาย</a>
+                <a href="staff.html" class="block px-4 py-2 rounded-md hover:bg-white/10 hover:text-white transition">บุคลากร</a>
+                <div class="h-px w-full bg-borderDark my-2"></div>
+                <a href="https://discord.gg/PwswGCaHSa" target="_blank" class="block px-4 py-2 rounded-md text-[#5865F2] hover:bg-[#5865F2]/10 transition font-medium flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M13.545 2.907a13.227 13.227 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.19 12.19 0 0 0-3.658 0 8.258 8.258 0 0 0-.412-.833.051.051 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.041.041 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032c.001.014.01.028.021.037a13.276 13.276 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019c.308-.42.582-.863.818-1.329a.05.05 0 0 0-.01-.059.051.051 0 0 0-.018-.011 8.875 8.875 0 0 1-1.248-.595.05.05 0 0 1-.02-.066.051.051 0 0 1 .015-.019c.084-.063.168-.129.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.052.052 0 0 1 .053.007c.08.066.164.132.248.195a.051.051 0 0 1-.004.085 8.254 8.254 0 0 1-1.249.594.05.05 0 0 0-.03.03.052.052 0 0 0 .02.059c.236.466.51.91.819 1.329a.05.05 0 0 0 .056.019 13.235 13.235 0 0 0 4.001-2.02.049.049 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.034.034 0 0 0-.02-.019Zm-8.198 7.307c-.789 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612Zm5.316 0c-.788 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612Z"/>
+                    </svg>
+                    Join Discord
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    
+
+    <!-- เมนูนำทางภายในหน้า (In-page Navigation) -->
+    <div class="border-b border-borderDark bg-cardDark">
+        <div class="max-w-4xl mx-auto px-6 py-3 flex gap-6 text-xs font-light text-gray-400">
+            <a href="#tos" class="hover:text-white transition">ข้อตกลงการใช้บริการ (TOS)</a>
+            <a href="#privacy" class="hover:text-white transition">นโยบายความเป็นส่วนตัว (Privacy Policy)</a>
+        </div>
+    </div>
+
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-12 w-full">
+
+
+
+        <!-- ========================================== -->
+        <!-- ส่วนที่ 1: ข้อตกลงการใช้บริการ (Terms of Service) -->
+        <!-- ========================================== -->
+        <section id="tos" class="mb-20">
+            <h1 class="text-2xl font-semibold mb-6">ข้อตกลงการใช้บริการ (Terms of Service)</h1>
+
+            <!-- กล่องแจ้งเตือน -->
+            <div class="bg-yellow-600/10 border border-yellow-600/30 rounded-md p-4 mb-8 flex items-start gap-3">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-yellow-500 flex-shrink-0 mt-0.5" fill="none"
+                    viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                </svg>
+                <p class="text-yellow-500 text-xs font-light leading-relaxed">
+                    กรุณาอ่านและทำความเข้าใจเงื่อนไขฉบับนี้อย่างถี่ถ้วน
+                    การที่คุณก้าวเข้ามาสู่เซิร์ฟเวอร์หรือช่องทางติดต่อใดๆ ของ WINEY SCHOOL ถือว่าคุณได้รับทราบ ยอมรับ
+                    และยินยอมที่จะปฏิบัติตามกฎระเบียบของสถาบันแห่งนี้ทุกประการ
+                </p>
+            </div>
+
+            <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                สัญญานี้เป็นข้อตกลงระหว่างคุณ (ในฐานะ "นักเรียน" หรือ "ผู้เล่น") กับทีมบริหารจัดการ <strong
+                    class="text-gray-300 font-medium">WINEY SCHOOL</strong> ("ทีมงาน" หรือ "ผู้ให้บริการ")
+                ซึ่งครอบคลุมการใช้งานตัวเกมเซิร์ฟเวอร์ เว็บไซต์หลัก และช่องทางการให้บริการเสริมอื่นๆ ภายใต้การดูแลของเรา
+            </p>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">1. การจำกัดความรับผิดชอบ (Disclaimer)</h2>
+            <ul class="list-disc pl-5 space-y-2 text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                <li>ทีมงาน WINEY SCHOOL บริหารจัดการด้วยตัวเราเองเพียงผู้เดียว ไม่ได้มีส่วนเกี่ยวข้อง เป็นพันธมิตร
+                    หรือได้รับการรับรองจาก Rockstar Games, Inc. หรือแพลตฟอร์ม CitizenFX (Cfx.RE) แต่อย่างใด</li>
+                <li>การให้บริการทุกรูปแบบภายในรั้ว WINEY SCHOOL อยู่ภายใต้ความรับผิดชอบของเราเท่านั้น</li>
+                <li>หากมีลิงก์หรือช่องทางที่เชื่อมโยงไปยังเว็บไซต์ภายนอกที่ไม่ได้อยู่ภายใต้โดเมนของเรา
+                    ทางทีมงานจะไม่มีส่วนรับผิดชอบต่อเนื้อหา หรือความเสียหายใดๆ ที่เกิดขึ้นจากแพลตฟอร์มของบุคคลที่สาม
+                </li>
+            </ul>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">2. กฎเกณฑ์และหลักความประพฤติ (Rules of Conduct)</h2>
+            <p class="text-gray-400 text-sm font-light mb-3">เพื่อให้สังคมในโรงเรียนดำเนินไปอย่างมีระเบียบ
+                (แม้จะมีการปะทะกันบ้างตามวิถีชาวแก๊ง) นักเรียนทุกคนต้องเคารพกฎและห้ามกระทำการดังต่อไปนี้โดยเด็ดขาด:</p>
+            <ul class="list-disc pl-5 space-y-2 text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                <li>ใช้งานเซิร์ฟเวอร์ในทางที่ผิดกฎหมาย หรือมีเจตนาสร้างความเดือดร้อนต่อส่วนรวม</li>
+                <li>ลักลอบใช้โปรแกรมช่วยเล่น (มอด/แฮก), สคริปต์โกง หรือเครื่องมือใดๆ ที่ทำให้เซิร์ฟเวอร์ขาดความเสถียร
+                    หรือเอาเปรียบผู้เล่นคนอื่นในระบบการต่อสู้</li>
+                <li>พยายามแกะโค้ด ดัดแปลงข้อมูล หรือทำวิศวกรรมย้อนกลับ (Reverse Engineer) ระบบต่างๆ
+                    ของเซิร์ฟเวอร์ไม่ว่ากรณีใดๆ</li>
+                <li>แสวงหาผลกำไรจากตัวเซิร์ฟเวอร์ นำผลงาน ลิขสิทธิ์ หรือทรัพย์สินทางปัญญาของทีมงานไปใช้โดยพละการ
+                    หรือไม่ได้รับอนุญาต</li>
+            </ul>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">3. การพ้นสภาพนักเรียนและการยุติบริการ (Termination)</h2>
+            <ul class="list-disc pl-5 space-y-2 text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                <li><strong class="text-gray-300 font-medium">สิทธิของผู้เล่น:</strong>
+                    คุณสามารถขอลาออกจากสถาบันและยุติการใช้บริการได้ทุกเมื่อ
+                    หากต้องการล้างประวัติของคุณออกจากระบบอย่างถาวร สามารถยื่นเรื่องต่อทีมงานได้
+                    ซึ่งจะทำให้สิทธิการเข้าถึงเซิร์ฟเวอร์ของคุณสิ้นสุดลงทันที</li>
+                <li><strong class="text-gray-300 font-medium">สิทธิของทีมงาน:</strong> ฝ่ายปกครอง (ทีมงาน)
+                    ขอสงวนสิทธิ์ในการเชิญออก แบน หรือระงับการเข้าถึงเซิร์ฟเวอร์ของคุณได้ตลอดเวลา
+                    โดยไม่จำเป็นต้องแจ้งล่วงหน้า หากเราพิจารณาแล้วว่าคุณได้ละเมิดกฎของโรงเรียน
+                    หรือเพื่อป้องกันความเสียหายที่อาจลุกลามไปยังระบบและผู้เล่นท่านอื่นๆ</li>
+            </ul>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">4. ขอบเขตความรับผิดชอบ (Liability and Warranty)</h2>
+            <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                ทีมงานทุ่มเทอย่างเต็มที่เพื่อมอบประสบการณ์การโรลเพลย์ที่ลื่นไหลที่สุดเท่าที่จะทำได้
+                แต่เนื่องจากการเปิดเซิร์ฟเวอร์ต้องพึ่งพาตัวกลางอย่าง FiveM และ Discord ซึ่งเราควบคุมไม่ได้ 100%
+                ทางเราจึงไม่สามารถรับประกันได้ว่าเซิร์ฟเวอร์จะไม่มีอาการกระตุก ล่าช้า หรือล่มจากปัจจัยภายนอก
+                และเราขอปฏิเสธความรับผิดชอบต่อความเสียหายที่เกิดจากปัญหาของแพลตฟอร์มบุคคลที่สามเหล่านั้น
+            </p>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">5. การใช้และเปิดเผยข้อมูลส่วนบุคคล (Data Privacy &
+                Disclosure)</h2>
+            <ul class="list-disc pl-5 space-y-2 text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                <li>ผู้เล่นต้องรับรองว่าข้อมูลที่ให้ไว้กับสถาบันเป็นความจริงและถูกต้องตามกฎหมาย ทางทีมงานจะทำการจัดเก็บ
+                    ใช้งาน และอาจเปิดเผยข้อมูลส่วนนี้ตามความจำเป็น
+                    เพื่อให้การดูแลระบบโรลเพลย์และการรักษาความปลอดภัยเป็นไปอย่างมีประสิทธิภาพ
+                    และเกิดประโยชน์สูงสุดต่อส่วนรวม</li>
+                <li>ข้อมูลที่คุณมอบให้จะถูกจัดการภายใต้วัตถุประสงค์ที่ระบุไว้ใน "นโยบายความเป็นส่วนตัว (Privacy Policy)"
+                    ของเรา คุณสามารถเข้าไปอ่านรายละเอียดเชิงลึกเกี่ยวกับสิทธิของคุณได้ในหน้านโยบายดังกล่าว</li>
+            </ul>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">6. การอัปเดตและแก้ไขข้อตกลง (Updates to these terms)</h2>
+            <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                กฎระเบียบของโรงเรียนอาจมีการเปลี่ยนแปลงได้ตลอดเวลา เพื่อให้ทันต่อสถานการณ์ อัปเดตระบบ
+                หรือยกระดับความปลอดภัยให้รัดกุมยิ่งขึ้น หากคุณยังคงล็อกอินเข้ามาเล่นหลังจากที่เราประกาศเปลี่ยนกฎ
+                ถือว่าคุณยอมรับเงื่อนไขใหม่โดยอัตโนมัติ หากรู้สึกว่ารับกฎใหม่ไม่ได้
+                คุณมีสิทธิที่จะยุติการเล่นและขอให้ลบข้อมูลได้ตามเงื่อนไขข้อ 3
+            </p>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- ส่วนที่ 2: นโยบายความเป็นส่วนตัว (Privacy Policy) -->
+        <!-- ========================================== -->
+        <section id="privacy" class="border-t border-borderDark pt-16">
+            <h1 class="text-2xl font-semibold mb-6">นโยบายความเป็นส่วนตัว (Privacy Policy)</h1>
+
+            <p class="text-gray-400 text-sm font-light leading-relaxed mb-8">
+                โปรดอ่านนโยบายฉบับนี้อย่างละเอียด การที่คุณก้าวเท้าเข้ามาในรั้วสถาบันและใช้บริการเซิร์ฟเวอร์
+                <strong>WINEY SCHOOL</strong> จะถือว่า "นักเรียน" (ผู้เล่น) ทุกคนได้รับทราบ เข้าใจ
+                และยินยอมให้ทางทีมงานจัดเก็บและดำเนินการข้อมูลตามนโยบายที่ระบุไว้ด้านล่างนี้
+            </p>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">1. ข้อมูลที่เราเก็บรวบรวม</h2>
+            <p class="text-gray-400 text-sm font-light mb-3">เมื่อคุณมอบตัวเข้าเรียนและใช้งานเซิร์ฟเวอร์
+                เราจำเป็นต้องเก็บข้อมูลบางส่วนเพื่อใช้ในการระบุตัวตนและจัดระเบียบสังคมภายในโรงเรียน:</p>
+            <ul class="list-disc pl-5 space-y-2 text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                <li><strong class="text-gray-300 font-medium">ข้อมูลที่คุณมอบให้เรา:</strong> รหัสประจำตัวบัญชี Discord
+                    (Discord ID), รหัสประจำตัวบัญชี Steam (Steam Identifier) รวมถึงข้อมูลที่เกิดจากการทำกิจกรรมต่างๆ
+                    ในรั้วโรงเรียน เช่น การตั้งแก๊ง, ประวัติการต่อสู้, การอัปโหลดรูปภาพโปรไฟล์
+                    หรือเนื้อหาที่คุณนำเข้าสู่เซิร์ฟเวอร์</li>
+                <li><strong class="text-gray-300 font-medium">ข้อมูลที่ระบบเก็บอัตโนมัติ:</strong>
+                    ข้อมูลเชิงลึกด้านความปลอดภัยของตัวเครื่อง (โปรดดูรายละเอียดในหัวข้อระบบ Anti-Cheat ด้านล่าง)</li>
+            </ul>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">2. การนำข้อมูลไปใช้งาน</h2>
+            <ul class="list-disc pl-5 space-y-2 text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                <li><strong class="text-gray-300 font-medium">บริหารจัดการระบบโรงเรียน:</strong>
+                    เพื่อดูแลระบบฐานข้อมูลของนักเรียน อำนวยความสะดวกในการเข้าเล่น และให้ความช่วยเหลือเมื่อเกิดปัญหา</li>
+                <li><strong class="text-gray-300 font-medium">พัฒนาระบบและรักษาความปลอดภัย:</strong>
+                    วิเคราะห์พฤติกรรมการเล่น ปรับสมดุลระบบการต่อสู้ (ตีกัน) ให้มีความเป็นธรรม
+                    ตรวจจับการใช้โปรแกรมเอาเปรียบ และจัดการกับผู้ที่ฝ่าฝืนกฎของโรงเรียน</li>
+                <li><strong class="text-gray-300 font-medium">การติดต่อสื่อสาร:</strong> ใช้เพื่อแจ้งข่าวสาร
+                    กิจกรรมภายในเซิร์ฟเวอร์ หรือประกาศการอัปเดตแพทช์ใหม่ๆ</li>
+            </ul>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">3. การเก็บรักษาและปรับปรุงนโยบาย</h2>
+            <p class="text-gray-400 text-sm font-light mb-8 leading-relaxed">
+                เราจะเก็บรักษาประวัติของคุณไว้ตราบเท่าที่จำเป็นต่อการให้บริการ หรือจนกว่าจะหมดความจำเป็น
+                สภานักเรียนและทีมงานอาจมีการปรับปรุงนโยบายฉบับนี้ตามความเหมาะสม หากคุณยังคงเข้ามาเรียน (เล่นเกม)
+                หลังมีการอัปเดต จะถือว่าคุณยอมรับกติกาใหม่โดยปริยาย
+            </p>
+
+            <h2 class="text-lg font-medium mb-3 text-gray-200">4. ระบบตรวจจับและฝ่ายปกครอง (Sentry & Broken Anti-Cheat)
+            </h2>
+            <p class="text-gray-400 text-sm font-light mb-3">เพื่อรักษาความยุติธรรมในการต่อสู้และป้องกันการโกงทุกรูปแบบ
+                ระบบ Sentry และ Broken Anti-Cheat จะทำหน้าที่เสมือน "ฝ่ายปกครอง" ในการตรวจสอบความผิดปกติ
+                โดยอาจมีการประมวลผลข้อมูลดังต่อไปนี้:</p>
+            <ul class="list-disc pl-5 space-y-2 text-gray-400 text-sm font-light mb-4 leading-relaxed">
+                <li>หมายเลข IP Address, Game Identifier (FiveM / Steam)</li>
+                <li>ข้อมูลและหมายเลขประจำเครื่อง (Hardware ID / Serial Number)</li>
+                <li>ข้อมูลเกี่ยวกับหน่วยความจำ (Memory) การทำงานของระบบปฏิบัติการ (OS) ไดรเวอร์ และ Process ในเครื่อง
+                </li>
+                <li>พฤติกรรมการเข้าปะทะ การใช้ไอเทม และการโต้ตอบกับระบบต่างๆ ภายในโรงเรียน</li>
+                <li>ไฟล์ Log ของ FiveM และสแกนหาไฟล์โปรแกรมที่น่าสงสัยในเครื่องของผู้เล่น</li>
+            </ul>
+            <div class="bg-cardDark border border-borderDark rounded-md p-4 mt-4">
+                <p class="text-gray-400 text-xs font-light leading-relaxed">
+                    <strong class="text-gray-300 font-medium">ความมุ่งมั่นด้านความปลอดภัย:</strong> ระบบ Anti-Cheat
+                    จะบันทึกข้อมูลเท่าที่จำเป็นเท่านั้น หากพบผู้กระทำผิด
+                    ระบบจะดึงเฉพาะข้อมูลที่ใช้ประกอบหลักฐานการโกงเพื่อดำเนินการแบน
+                    และจะทำลายข้อมูลส่วนตัวที่ไม่เกี่ยวข้องทิ้งทันที
+                    ข้อมูลการกระทำผิดนี้อาจถูกเก็บรักษาไว้ตลอดช่วงการให้บริการของเซิร์ฟเวอร์
+                    เพื่อป้องกันการกลับมากระทำผิดซ้ำ
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-borderDark py-6 text-center text-xs text-gray-500 mt-auto font-light">
+        <p>© 2026 ZEEONEZ. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
